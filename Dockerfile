@@ -1,5 +1,5 @@
 ARG IPTABLES_VER=1.8.0
-ARG ZLIB_VER=1.3.2
+ARG ZLIB_VER=1.4
 ARG IODINE_VER=0.9.0
 
 FROM spritsail/debian-builder:stable as builder
